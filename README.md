@@ -1,6 +1,6 @@
 ## Hi, my name is Dmitriy! 👋
 
-I am a junior QA engineer focused on software quality assurance. <br>Here I share my work in testing web and mobile applications. <br>
+I am a QA engineer focused on software quality assurance. <br>Here I share my work in testing web and mobile applications. <br>
  I invite you to explore my <a href = "https://docs.google.com/document/d/1IOc4Ofrd136iAKW8HnGVdtIDzHwVyTPyoe_4LIkeTX4/edit?usp=sharing"> <strong><em>resume</em></strong> </a>
 
  - 💼 <strong>To contact me:</strong> 
@@ -103,4 +103,5 @@ Basic version control commands. </li>
 
 
 ---
+
 
