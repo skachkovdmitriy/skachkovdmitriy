@@ -105,3 +105,16 @@ Basic version control commands. </li>
 ---
 
 
+<h2> 🤖 Test automation projects:</h2>
+<ul>
+<li>
+  Featured test:
+  <a href="https://gist.github.com/skachkovdmitriy/91daf26b55673fdab24b8c9571a9c974">E2E Order Flow</a>
+  — Python / pytest automation of the order creation workflow.
+  Validates REST API, PostgreSQL, Kafka events, and web UI
+  using Playwright and Page Object Model (POM).
+</li>
+</ul>
+
+
+---
